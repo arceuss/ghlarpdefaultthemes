@@ -1,0 +1,5 @@
+ghlarp_split 2 shader 512 256 1
+alpha 3
+"Notes/green/star_normal.0.0.png" plain note_sp_active:note_sp_active 0 1.20000005 1.39999998 1 1.39999998 36 64
+"Notes/green/tap_starpower.0.1.png" plain fixed 1 1 1 1 1 0 0
+"Notes/green/star_normal.0.2.png" plain fixed 1 1 1 1 1 0 0

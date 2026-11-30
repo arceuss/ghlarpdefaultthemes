@@ -1,0 +1,5 @@
+ghlarp_split 2 shader 128 64 1
+alpha 3
+"Frets/yellow/mid.0.0.png" plain fixed 1 1 1 1 1 0 0
+"Frets/yellow/mid.0.1.png" plain fixed 1 1 1 1 1 0 0
+"Frets/yellow/mid.0.2.png" plain striker_cover_yellow 1.10000002 1 0 1 1.10000002 0 0

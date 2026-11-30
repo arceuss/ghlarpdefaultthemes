@@ -1,0 +1,99 @@
+[
+  {
+    "file": "note_hit.png",
+    "material": "sys_note_hit01_sys_note_hit01",
+    "properties": {
+      "m_sampAnimation": "tex\\models\\highway\\Note_Hit01.dds",
+      "m_ucells": "4.0",
+      "m_vcells": "4.0",
+      "m_Offset": "0.0",
+      "m_startFade": "1.0",
+      "m_endFade": "1.0",
+      "m_psPass0MaterialColor": "$col_hit_orange",
+      "m_FPS": "60.0",
+      "template": "AnimatedTexture_UI"
+    },
+    "blend": "Add"
+  },
+  {
+    "file": "note_hit_blue.png",
+    "material": "sys_note_hit_blue_01_sys_note_hit_blue_01",
+    "properties": {
+      "m_sampAnimation": "tex\\models\\highway\\Note_Hit01.dds",
+      "m_ucells": "4.0",
+      "m_vcells": "4.0",
+      "m_Offset": "0.0",
+      "m_startFade": "1.0",
+      "m_endFade": "1.0",
+      "m_psPass0MaterialColor": "$col_hit_blue",
+      "m_FPS": "60.0",
+      "template": "AnimatedTexture_UI"
+    },
+    "blend": "Add"
+  },
+  {
+    "file": "particle_spark.png",
+    "material": "sys_Particle_Spark01_sys_Particle_Spark01",
+    "texture_checksum": "0x44e7b154",
+    "colour": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "scalar_registers": [],
+    "shader_checksum": "0x18564175",
+    "render_header": {
+      "0x9c": 4,
+      "0xa8": 1
+    }
+  },
+  {
+    "file": "sustain_hold.png",
+    "material": "sys_whammy_hold01_sys_whammy_hold01",
+    "texture_checksum": "0x736906de",
+    "colour": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "scalar_registers": [
+      4.0,
+      4.0,
+      30.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "shader_checksum": "0x98d259f8",
+    "render_header": {
+      "0x9c": 4,
+      "0xa8": 1
+    }
+  },
+  {
+    "file": "sustain_hold_blue.png",
+    "material": "sys_whammy_hold01_sys_whammy_hold01",
+    "texture_checksum": "0x736906de",
+    "colour": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "scalar_registers": [
+      4.0,
+      4.0,
+      30.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "shader_checksum": "0x98d259f8",
+    "render_header": {
+      "0x9c": 4,
+      "0xa8": 1
+    }
+  }
+]

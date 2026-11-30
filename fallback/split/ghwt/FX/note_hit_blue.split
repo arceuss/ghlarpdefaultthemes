@@ -1,0 +1,3 @@
+ghlarp_split 2 shader 256 512 1
+add 1
+"FX/note_hit.0.0.png" plain striker_hit_flame_sp_active 0 1 1 1 1 0 0

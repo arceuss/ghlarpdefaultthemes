@@ -1,0 +1,5 @@
+ghlarp_split 2 shader 2048 256 1
+alpha 3
+"Notes/open/star_normal.0.0.png" plain note_open 0.75 0 1 1 1 0 0
+"Notes/open/star_normal.0.1.png" plain fixed 1 1 1 1 1 0 0
+"Notes/open/star_normal.0.2.png" plain note_sp_phrase 0 1 1 1 1 0 0

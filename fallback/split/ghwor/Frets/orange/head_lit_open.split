@@ -1,0 +1,5 @@
+ghlarp_split 2 fold 128 64 1
+alpha 3
+"Frets/green/head.0.0.png" mirror fixed 1 1 1 1 1 0 0
+"Frets/green/head.0.1.png" mirror striker_cover_orange 0.5 0 1 1 1 0 0
+"Frets/green/head.0.2.png" mirror striker_cover_orange 2 1.5 1 1 2 0 0

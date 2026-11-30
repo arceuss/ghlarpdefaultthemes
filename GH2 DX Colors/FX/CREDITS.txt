@@ -1,0 +1,2 @@
+note_hit, note_hit_blue and particle_spark come from donnaken15's FastGH3 GH2 theme
+(fx_hit.jpg, fx_hit_sp.jpg, fx_spark.dds); see that theme's credits.txt.

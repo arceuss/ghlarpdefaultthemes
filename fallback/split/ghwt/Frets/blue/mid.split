@@ -1,0 +1,5 @@
+ghlarp_split 2 shader 128 64 1
+alpha 3
+"Frets/red/mid.0.0.png" mirror fixed 1 1 1 1 1 0 0
+"Frets/red/mid.0.1.png" mirror fixed 1 1 1 1 1 0 0
+"Frets/red/mid.0.2.png" mirror striker_cover_blue 0 0.5 1 1 1 0 0
