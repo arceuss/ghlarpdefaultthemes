@@ -1,0 +1,7 @@
+ghlarp_split 2 fold 512 256 2
+alpha 3
+"Notes/drums/red/normal.0.0.png" plain fixed 1 1 1 1 1 0 0
+"Notes/drums/red/normal.0.2.png" plain fixed 1 1 1 1 1 0 0
+"Notes/drums/red/normal.0.2.png" plain fixed 0 0 0 0 1 0 0
+add 1
+"Notes/drums/red/normal.1.0.png" plain note_red 1.20000005 0 0 1 1.20000005 0 0

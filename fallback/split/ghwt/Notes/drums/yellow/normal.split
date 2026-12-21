@@ -1,0 +1,5 @@
+ghlarp_split 2 shader 128 64 1
+alpha 3
+"Notes/drums/red/normal.0.0.png" plain fixed 1 1 1 1 1 0 0
+"Notes/drums/red/normal.0.1.png" plain note_yellow 1.14999998 1 0 1 1.14999998 0 0
+"Notes/drums/red/normal.0.2.png" plain fixed 1 1 1 0.5 1 0 0

@@ -1,0 +1,7 @@
+ghlarp_split 2 fold 2048 256 3
+alpha 1
+"Notes/drums/kick/normal.0.0.png" plain fixed 1 1 1 1 1 0 0
+alpha 1
+"Notes/drums/kick/normal.1.0.png" plain note_sp_active 0 0.5 0.5 1 0.5 0 0
+add 1
+"Notes/drums/kick/normal.1.0.png" plain fixed 0.5 0.5 0.5 1 1 0 0
